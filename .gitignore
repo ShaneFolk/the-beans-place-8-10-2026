@@ -26,3 +26,8 @@ dist-ssr
 # Docker
 Dockerfile
 .dockerignore
+
+
+# env files
+.env
+.env.*
